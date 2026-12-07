@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial Freedom — Own Your Time</title>
+  <meta name="description" content="A practical guide to financial freedom: pay off debt, build an emergency fund, invest consistently, and calculate your FI number." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#top">Freedom<span>Fund</span></a>
+      <div class="nav-links">
+        <a href="#pillars">Pillars</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#budget">Budget</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Financial freedom, step by step</p>
+      <h1>Work because you want to,<br />not because you have to.</h1>
+      <p class="lead">
+        Financial freedom means your savings and investments cover your life —
+        so your time belongs to you. It isn't about being rich overnight.
+        It's about a system: spend intentionally, clear debt, and invest the difference, every month.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calculator">Calculate my FI number</a>
+        <a class="btn btn-ghost" href="#roadmap">See the roadmap</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>25×</strong><span>your annual expenses = your FI number</span></div>
+        <div><strong>4%</strong><span>the classic safe withdrawal guide</span></div>
+        <div><strong>Day 1</strong><span>is all it takes to start</span></div>
+      </div>
+    </section>
+
+    <section id="pillars" class="section container">
+      <h2>The 5 pillars</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>1. Track everything</h3>
+          <p>You can't fix what you can't see. List your income, spending, debts, and savings for one honest month.</p>
+        </article>
+        <article class="card">
+          <h3>2. Spend intentionally</h3>
+          <p>Cut what doesn't add value, not what you love. Direct the difference toward your future, automatically.</p>
+        </article>
+        <article class="card">
+          <h3>3. Kill expensive debt</h3>
+          <p>High-interest debt is freedom in reverse. Pay the smallest balance first for momentum (snowball) or the highest rate first to save money (avalanche) — then stick to the plan every month.</p>
+        </article>
+        <article class="card">
+          <h3>4. Build a safety net</h3>
+          <p>Save 3–6 months of essential expenses in an easy-access account, so one surprise never puts you back in debt.</p>
+        </article>
+        <article class="card">
+          <h3>5. Invest the gap</h3>
+          <p>Invest consistently in diversified, low-cost funds. Time in the market and compound growth do the heavy lifting.</p>
+        </article>
+        <article class="card highlight">
+          <h3>The golden rule</h3>
+          <p><strong>Pay yourself first.</strong> On payday, move money to savings and investments before spending — not whatever is left at the end of the month.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section container">
+      <h2>Your roadmap</h2>
+      <ol class="roadmap">
+        <li><strong>Know your numbers</strong> — net worth, monthly cash flow, and every debt with its rate and due date.</li>
+        <li><strong>Starter emergency fund</strong> — save your first small buffer (e.g. one month of essentials).</li>
+        <li><strong>Clear high-interest debt</strong> — automate payments and attack one debt at a time.</li>
+        <li><strong>Full emergency fund</strong> — build it to 3–6 months of essentials.</li>
+        <li><strong>Invest 15–25% of income</strong> — automate it on payday and raise it with every pay rise.</li>
+        <li><strong>Grow income &amp; stay the course</strong> — skills, side income, and patience through market ups and downs.</li>
+        <li><strong>Reach your FI number</strong> — when investments hit 25× annual expenses, work becomes a choice.</li>
+      </ol>
+    </section>
+
+    <section id="calculator" class="section container">
+      <h2>FI number calculator</h2>
+      <p class="section-intro">Your FI number is roughly 25 times your annual spending. Enter your numbers to see yours — and how long consistent investing could take to get there.</p>
+      <div class="calc card">
+        <label>Monthly expenses ($)
+          <input type="number" id="monthlyExpenses" value="2000" min="0" step="50" />
+        </label>
+        <label>Monthly investment ($)
+          <input type="number" id="monthlyInvestment" value="500" min="0" step="50" />
+        </label>
+        <label>Current savings / investments ($)
+          <input type="number" id="currentSavings" value="10000" min="0" step="500" />
+        </label>
+        <label>Expected annual return (%)
+          <input type="number" id="annualReturn" value="7" min="0" max="20" step="0.5" />
+        </label>
+        <div class="calc-results">
+          <div><span>Your FI number</span><strong id="fiNumber">—</strong></div>
+          <div><span>Estimated time to reach it</span><strong id="fiYears">—</strong></div>
+          <div><span>Value if you just saved (no investing)</span><strong id="noInvest">—</strong></div>
+        </div>
+        <p class="note">Illustration only, not financial advice. Returns aren't guaranteed; the estimate assumes a steady monthly contribution and a constant return, compounded monthly.</p>
+      </div>
+    </section>
+
+    <section id="budget" class="section container">
+      <h2>The 50 / 30 / 20 budget</h2>
+      <p class="section-intro">A simple starting split for after-tax income: 50% needs, 30% wants, 20% savings &amp; debt payoff. Try it with your income:</p>
+      <div class="calc card">
+        <label>Monthly take-home income ($)
+          <input type="number" id="income" value="3000" min="0" step="100" />
+        </label>
+        <div class="calc-results">
+          <div><span>Needs (50%)</span><strong id="needs">—</strong></div>
+          <div><span>Wants (30%)</span><strong id="wants">—</strong></div>
+          <div><span>Savings &amp; debt (20%)</span><strong id="savings">—</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Monthly freedom checklist</h2>
+      <ul class="checklist" id="checklist">
+        <li><label><input type="checkbox" /> Paid myself first on payday</label></li>
+        <li><label><input type="checkbox" /> All debt payments made on time</label></li>
+        <li><label><input type="checkbox" /> Reviewed last month's spending</label></li>
+        <li><label><input type="checkbox" /> Investment contribution sent</label></li>
+        <li><label><input type="checkbox" /> Emergency fund is growing (or full)</label></li>
+        <li><label><input type="checkbox" /> One way to grow income explored</label></li>
+      </ul>
+      <p class="note" id="checklistProgress"></p>
+    </section>
+
+    <section id="faq" class="section container">
+      <h2>Common questions</h2>
+      <details>
+        <summary>How much do I need to retire / be free?</summary>
+        <p>A common guide is 25× your annual expenses (the 4% rule). Spend $40,000 a year and the target is about $1,000,000 invested. Lower expenses mean a lower target — which is why lifestyle design matters as much as income.</p>
+      </details>
+      <details>
+        <summary>Should I pay off debt or invest first?</summary>
+        <p>Usually: build a small starter emergency fund, clear high-interest debt (roughly anything above ~7–8%), then invest while finishing lower-rate debt. The maths and the peace of mind both point that way.</p>
+      </details>
+      <details>
+        <summary>Is financial freedom only for high earners?</summary>
+        <p>No. Your savings rate matters more than your income level. Someone saving 50% of a modest income is on a far shorter path than someone saving 5% of a large one.</p>
+      </details>
+      <details>
+        <summary>Is this financial advice?</summary>
+        <p>No — this site is education only. For decisions about your own money, consider speaking with a licensed financial adviser who knows your situation.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>FreedomFund — education only, not financial advice.</p>
+      <p>Start today: track one month, automate one transfer, clear one debt.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
