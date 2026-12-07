@@ -65,6 +65,24 @@ function updateChecklist() {
 $("income").addEventListener("input", updateBudget);
 document.querySelectorAll("#checklist input").forEach((b) => b.addEventListener("change", updateChecklist));
 
+// Menu hamburger untuk layar kecil (smartphone & tablet)
+const navToggle = $("navToggle");
+const navLinks = $("navLinks");
+function closeNav() {
+  navLinks.classList.remove("open");
+  navToggle.classList.remove("open");
+  navToggle.setAttribute("aria-expanded", "false");
+}
+navToggle.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("open");
+  navToggle.classList.toggle("open", open);
+  navToggle.setAttribute("aria-expanded", String(open));
+});
+navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeNav));
+document.addEventListener("click", (e) => {
+  if (navLinks.classList.contains("open") && !e.target.closest(".nav")) closeNav();
+});
+
 updateCalculator();
 updateBudget();
 updateChecklist();
