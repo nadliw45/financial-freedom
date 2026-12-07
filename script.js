@@ -1,6 +1,6 @@
 const fmt = (n) =>
   isFinite(n)
-    ? n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 })
+    ? n.toLocaleString("id-ID", { style: "currency", currency: "IDR", maximumFractionDigits: 0 })
     : "—";
 
 const $ = (id) => document.getElementById(id);
@@ -14,7 +14,7 @@ function updateCalculator() {
   const fiNumber = expenses * 12 * 25;
   $("fiNumber").textContent = fmt(fiNumber);
 
-  // Months to reach FI, compounding monthly; cap search at 100 years.
+  // Bulan yang dibutuhkan untuk mencapai target, dihitung majemuk bulanan; pencarian dibatasi 100 tahun.
   const r = annualReturn / 12;
   let balance = current;
   let months = 0;
@@ -32,14 +32,14 @@ function updateCalculator() {
 
   $("fiYears").textContent =
     months === 0
-      ? "You've already reached it 🎉"
+      ? "Kamu sudah mencapainya 🎉"
       : isFinite(months)
-        ? `${Math.floor(months / 12)} years, ${months % 12} months`
-        : "Not reachable on these inputs — try raising the monthly amount";
+        ? `${Math.floor(months / 12)} tahun, ${months % 12} bulan`
+        : "Tidak tercapai dengan angka ini — coba naikkan jumlah bulanannya";
 
-  // Comparison: same time period, contributions only, no growth.
+  // Perbandingan: periode yang sama, hanya setoran, tanpa pertumbuhan.
   $("noInvest").textContent = isFinite(months)
-    ? fmt(current + monthly * months) + " (vs. " + fmt(fiNumber) + " invested)"
+    ? fmt(current + monthly * months) + " (vs. " + fmt(fiNumber) + " jika diinvestasikan)"
     : "—";
 }
 
@@ -55,8 +55,8 @@ function updateChecklist() {
   const done = [...boxes].filter((b) => b.checked).length;
   $("checklistProgress").textContent =
     done === 0
-      ? "Tick items off as you complete them this month."
-      : `${done} of ${boxes.length} done this month${done === boxes.length ? " — full house, well done!" : "."}`;
+      ? "Centang itemnya satu per satu saat kamu menyelesaikannya bulan ini."
+      : `${done} dari ${boxes.length} selesai bulan ini${done === boxes.length ? " — lengkap semua, kerja bagus!" : "."}`;
 }
 
 ["monthlyExpenses", "monthlyInvestment", "currentSavings", "annualReturn"].forEach((id) =>
