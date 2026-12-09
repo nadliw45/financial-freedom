@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uang.fauzy.eu.org/sitemap.xml
